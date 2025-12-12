@@ -33,4 +33,9 @@ public class JointController : DofControllerBase
         drive.target = targetDeg;
         articulation.xDrive = drive;
     }
+
+    private void ApplyArticulate(float normalized)
+    {
+        
+    }
 }

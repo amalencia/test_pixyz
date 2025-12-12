@@ -1,4 +1,7 @@
 using UnityEngine;
+//Fixed .sln and .csproj to be Assembly-Csharp file
+//Allows the files to be connected to the unity library
+//Note to celebrate the insane increate of efficiency that will be implemented (12/4/25)
 
 //Base class for anything that represents one controllable DOF
 //driven by a normalized [0,1] position.

@@ -7,6 +7,16 @@
                 "value": "{\"m_Value\":false}"
             },
             {
+                "type": "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                "key": "OverridePrefabs",
+                "value": "{\"m_Value\":true}"
+            },
+            {
+                "type": "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                "key": "AddImportStampComponent",
+                "value": "{\"m_Value\":true}"
+            },
+            {
                 "type": "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
                 "key": "ImportModeSelected",
                 "value": "{\"m_Value\":0}"
@@ -14,7 +24,7 @@
             {
                 "type": "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
                 "key": "ToolboxActionOpened",
-                "value": "{\"m_Value\":99541656}"
+                "value": "{\"m_Value\":57249905}"
             },
             {
                 "type": "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
@@ -25,6 +35,51 @@
                 "type": "System.Collections.Generic.List`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
                 "key": "ToolboxActionsSelected",
                 "value": "{\"m_Value\":[572564654,79878745,57249905,58476964,99541656,451666,14249905]}"
+            },
+            {
+                "type": "UnityEditor.PixyzPlugin4Unity.PixyzProjectSettings+VolatileDataSaveMode, Unity.Pixyz.Plugin4Unity.ProjectSettings.Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+                "key": "AutoVolatileSaveMode",
+                "value": "{\"m_Value\":0}"
+            },
+            {
+                "type": "UnityEditor.PixyzPlugin4Unity.PixyzProjectSettings+SaveTexturesEnum, Unity.Pixyz.Plugin4Unity.ProjectSettings.Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+                "key": "SaveTextures",
+                "value": "{\"m_Value\":1}"
+            },
+            {
+                "type": "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                "key": "PrefabFolder",
+                "value": "{\"m_Value\":\"3DModels\"}"
+            },
+            {
+                "type": "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                "key": "CustomImportMaxSag",
+                "value": "{\"m_Value\":0.10000000149011612}"
+            },
+            {
+                "type": "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                "key": "CustomImportSagRatio",
+                "value": "{\"m_Value\":0.00009999999747378752}"
+            },
+            {
+                "type": "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                "key": "CustomSurfacicTolerance",
+                "value": "{\"m_Value\":3.0}"
+            },
+            {
+                "type": "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                "key": "CustomLineicTolerance",
+                "value": "{\"m_Value\":-1.0}"
+            },
+            {
+                "type": "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                "key": "CustomNormalTolerance",
+                "value": "{\"m_Value\":15.0}"
+            },
+            {
+                "type": "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                "key": "CustomPointCloudDensity",
+                "value": "{\"m_Value\":0.5}"
             }
         ]
     }

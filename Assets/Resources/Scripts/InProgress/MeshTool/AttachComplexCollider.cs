@@ -69,9 +69,6 @@ public class AttachComplexCollider : MonoBehaviour
                  * 1) Attach the script to a game object
                  * 2) When attaching the script to the game object, allow the user to decide how to create complex colliders for object and children
                  * 3) 
-                 * 
-                 * 
-                 * 
                  */
             }
         }
